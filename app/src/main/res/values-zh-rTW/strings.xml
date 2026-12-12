@@ -4,6 +4,8 @@
     <string name="xposed_service_unavailable_summary">請確認 Xposed 框架正在執行，並且已啟用本模組。</string>
     <string name="bypass_downgrade">允許降版安裝應用程式</string>
     <string name="bypass_downgrade_summary">允許應用程式在安裝新版本的情況下直接覆蓋安裝舊版本</string>
+    <string name="bypass_min_sdk">略過最低 SDK 版本限制</string>
+    <string name="bypass_min_sdk_summary">允許安裝 minSdkVersion 高於目前系統版本的 APK</string>
     <string name="bypass_verification">停用套裝安裝程式簽名驗證</string>
     <string name="bypass_verification_summary">停用安裝應用程式時的簽名驗證，可以安裝被修改的應用程式</string>
     <string name="bypass_resource_arsc_restrictions">略過 resources.arsc 對齊限制</string>
@@ -22,6 +24,8 @@
     <string name="bypass_shared_user_summary">允許套件使用與共用使用者不同的簽章。</string>
     <string name="disable_verification_agent">停用套件驗證代理程式</string>
     <string name="disable_verification_agent_summary">例如 Google Play 安全防護。</string>
+    <string name="disable_hyperos_adb_install_restrictions">停用 HyperOS ADB 安裝限制</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">略過 HyperOS 對透過 ADB 安裝應用程式的檢查</string>
     <string name="bypass_block">繞過黑名單</string>
     <string name="bypass_block_summary">繞過某些裝置如 Nothing Phone 上的黑名單</string>
     <string name="module_description">套件管理服務修改</string>

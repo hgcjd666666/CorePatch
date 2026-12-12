@@ -5,6 +5,7 @@ import org.lsposed.corepatch.XposedHelper.prefs
 
 object Config {
     const val BYPASS_DOWNGRADE = "downgrade"
+    const val BYPASS_MIN_SDK = "bypass_min_sdk"
     const val BYPASS_VERIFICATION = "bypass_verification"
     const val ALLOW_UNSIGNED_APK = "allow_unsigned_apk"
     const val DISTRUST_SYSTEM_INSTALLER = "distrust_system_installer"
@@ -15,10 +16,13 @@ object Config {
     const val ALLOW_HIDDEN_APIS_FOR_SYSTEM_APPS = "allow_hidden_apis_for_system_apps"
     const val BYPASS_SHARED_USER = "bypass_shared_user"
     const val DISABLE_VERIFICATION_AGENT = "disable_verification_agent"
+    const val DISABLE_DEVELOPER_VERIFICATION = "disable_developer_verification"
+    const val DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS = "disable_hyperos_adb_install_restrictions"
     const val BYPASS_BLOCK = "bypass_block"
 
     private val allConfig = arrayOf(
         BYPASS_DOWNGRADE,
+        BYPASS_MIN_SDK,
         BYPASS_VERIFICATION,
         ALLOW_UNSIGNED_APK,
         DISTRUST_SYSTEM_INSTALLER,
@@ -29,6 +33,8 @@ object Config {
         ALLOW_HIDDEN_APIS_FOR_SYSTEM_APPS,
         BYPASS_SHARED_USER,
         DISABLE_VERIFICATION_AGENT,
+        DISABLE_DEVELOPER_VERIFICATION,
+        DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS,
         BYPASS_BLOCK
     )
 
@@ -42,6 +48,10 @@ object Config {
 
     fun isBypassDowngradeEnabled(): Boolean {
         return prefs.getBoolean(BYPASS_DOWNGRADE, false)
+    }
+
+    fun isBypassMinSdkEnabled(): Boolean {
+        return prefs.getBoolean(BYPASS_MIN_SDK, false)
     }
 
     fun isBypassVerificationEnabled(): Boolean {
@@ -104,6 +114,14 @@ object Config {
 
     fun isDisableVerificationAgentEnabled(): Boolean {
         return prefs.getBoolean(DISABLE_VERIFICATION_AGENT, false)
+    }
+
+    fun isDisableDeveloperVerificationEnabled(): Boolean {
+        return prefs.getBoolean(DISABLE_DEVELOPER_VERIFICATION, false)
+    }
+
+    fun isDisableHyperOsAdbInstallRestrictionsEnabled(): Boolean {
+        return prefs.getBoolean(DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS, false)
     }
 
     fun isBypassBlockEnabled(): Boolean {

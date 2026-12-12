@@ -56,6 +56,9 @@ class MainActivity : Activity() {
         val bypassDowngrade = SwitchData(
             getString(R.string.bypass_downgrade), getString(R.string.bypass_downgrade_summary), Config.BYPASS_DOWNGRADE
         )
+        val bypassMinSdk = SwitchData(
+            getString(R.string.bypass_min_sdk), getString(R.string.bypass_min_sdk_summary), Config.BYPASS_MIN_SDK
+        )
         val bypassVerification = SwitchData(
             getString(R.string.bypass_verification), getString(R.string.bypass_verification_summary), Config.BYPASS_VERIFICATION
         )
@@ -99,12 +102,23 @@ class MainActivity : Activity() {
         val disableVerificationAgent = SwitchData(
             getString(R.string.disable_verification_agent), getString(R.string.disable_verification_agent_summary), Config.DISABLE_VERIFICATION_AGENT
         )
+        val disableDeveloperVerification = SwitchData(
+            getString(R.string.disable_developer_verification),
+            getString(R.string.disable_developer_verification_summary),
+            Config.DISABLE_DEVELOPER_VERIFICATION
+        )
+        val disableHyperOsAdbInstallRestrictions = SwitchData(
+            getString(R.string.disable_hyperos_adb_install_restrictions),
+            getString(R.string.disable_hyperos_adb_install_restrictions_summary),
+            Config.DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS
+        )
         val bypassBlock = SwitchData(
             getString(R.string.bypass_block), getString(R.string.bypass_block_summary), Config.BYPASS_BLOCK
         )
 
         val dataSet = arrayListOf(
             bypassDowngrade,
+            bypassMinSdk,
             bypassVerification,
             allowUnsignedApk,
             distrustSystemInstaller,
@@ -115,6 +129,8 @@ class MainActivity : Activity() {
             allowHiddenApisForSystemApps,
             bypassSharedUser,
             disableVerificationAgent,
+            disableDeveloperVerification,
+            disableHyperOsAdbInstallRestrictions,
             bypassBlock
         )
 

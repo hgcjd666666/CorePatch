@@ -9,12 +9,15 @@ import org.lsposed.corepatch.hook.ApkSigningBlockUtilsHook
 import org.lsposed.corepatch.hook.ApplicationInfoHook
 import org.lsposed.corepatch.hook.AssetManagerHook
 import org.lsposed.corepatch.hook.BaseHook
+import org.lsposed.corepatch.hook.FrameworkParsingPackageUtilsHook
 import org.lsposed.corepatch.hook.InstallCallerGateHook
 import org.lsposed.corepatch.hook.InstallPackageHelperHook
 import org.lsposed.corepatch.hook.KeySetManagerServiceHook
 import org.lsposed.corepatch.hook.MessageDigestHook
 import org.lsposed.corepatch.hook.NtConfigListServiceImplHook
+import org.lsposed.corepatch.hook.PackageInstallerSessionHook
 import org.lsposed.corepatch.hook.PackageManagerServiceHook
+import org.lsposed.corepatch.hook.PackageManagerServiceImplHook
 import org.lsposed.corepatch.hook.PackageManagerServiceUtilsHook
 import org.lsposed.corepatch.hook.ReconcilePackageUtilsHook
 import org.lsposed.corepatch.hook.ScanPackageUtilsHook
@@ -113,12 +116,15 @@ class XposedMain : XposedModule() {
             ApkSigningBlockUtilsHook,
             ApplicationInfoHook,
             AssetManagerHook,
+            FrameworkParsingPackageUtilsHook,
             InstallCallerGateHook,
             InstallPackageHelperHook,
             KeySetManagerServiceHook,
             MessageDigestHook,
             NtConfigListServiceImplHook,
+            PackageInstallerSessionHook,
             PackageManagerServiceHook,
+            PackageManagerServiceImplHook,
             PackageManagerServiceUtilsHook,
             ReconcilePackageUtilsHook,
             ScanPackageUtilsHook,
